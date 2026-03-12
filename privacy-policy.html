@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy - Popzy</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, sans-serif;
+      line-height: 1.7;
+      color: #333;
+      background: #f9fafb;
+    }
+    
+    .container {
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 40px 20px;
+    }
+    
+    header {
+      text-align: center;
+      margin-bottom: 40px;
+      padding-bottom: 30px;
+      border-bottom: 1px solid #e5e7eb;
+    }
+    
+    .logo {
+      font-size: 32px;
+      font-weight: 700;
+      color: #6366f1;
+      margin-bottom: 10px;
+    }
+    
+    h1 {
+      font-size: 28px;
+      color: #111;
+      margin-bottom: 8px;
+    }
+    
+    .last-updated {
+      color: #6b7280;
+      font-size: 14px;
+    }
+    
+    .card {
+      background: white;
+      border-radius: 12px;
+      padding: 32px;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+      margin-bottom: 24px;
+    }
+    
+    h2 {
+      font-size: 20px;
+      color: #111;
+      margin-bottom: 16px;
+      padding-bottom: 8px;
+      border-bottom: 2px solid #6366f1;
+      display: inline-block;
+    }
+    
+    h3 {
+      font-size: 16px;
+      color: #374151;
+      margin: 20px 0 10px 0;
+    }
+    
+    p {
+      margin-bottom: 16px;
+      color: #4b5563;
+    }
+    
+    ul {
+      margin: 12px 0 16px 24px;
+      color: #4b5563;
+    }
+    
+    li {
+      margin-bottom: 8px;
+    }
+    
+    a {
+      color: #6366f1;
+      text-decoration: none;
+    }
+    
+    a:hover {
+      text-decoration: underline;
+    }
+    
+    .highlight-box {
+      background: #f0fdf4;
+      border: 1px solid #bbf7d0;
+      border-radius: 8px;
+      padding: 20px;
+      margin: 20px 0;
+    }
+    
+    .highlight-box.warning {
+      background: #fefce8;
+      border-color: #fef08a;
+    }
+    
+    .summary-item {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 8px;
+      color: #166534;
+    }
+    
+    .checkmark {
+      color: #22c55e;
+      font-weight: bold;
+    }
+    
+    footer {
+      text-align: center;
+      padding-top: 30px;
+      border-top: 1px solid #e5e7eb;
+      color: #6b7280;
+      font-size: 14px;
+    }
+    
+    code {
+      background: #f3f4f6;
+      padding: 2px 6px;
+      border-radius: 4px;
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="logo">Popzy</div>
+      <h1>Privacy Policy</h1>
+      <p class="last-updated">Last Updated: March 12, 2026</p>
+    </header>
+
+    <div class="card">
+      <h2>Overview</h2>
+      <p>Popzy is a Chrome extension that helps users generate personalized cold outreach messages for LinkedIn profiles using AI. We are committed to protecting your privacy and being transparent about our data practices.</p>
+      
+      <div class="highlight-box">
+        <strong>Quick Summary:</strong>
+        <div style="margin-top: 12px;">
+          <div class="summary-item"><span class="checkmark">✓</span> Your API key stays on your device</div>
+          <div class="summary-item"><span class="checkmark">✓</span> No data sent to our servers (we don't have any)</div>
+          <div class="summary-item"><span class="checkmark">✓</span> LinkedIn data is only used temporarily for message generation</div>
+          <div class="summary-item"><span class="checkmark">✓</span> All API communication is encrypted</div>
+          <div class="summary-item"><span class="checkmark">✓</span> You control your data — delete anytime</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>Data We Collect</h2>
+      
+      <h3>Data Stored Locally on Your Device</h3>
+      <p>Popzy stores the following data locally in your browser using Chrome's storage API:</p>
+      <ul>
+        <li><strong>OpenAI API Key:</strong> Your personal OpenAI API key is stored locally on your device to authenticate requests to OpenAI's services. This key never leaves your device except when making API calls directly to OpenAI.</li>
+        <li><strong>Onboarding Status:</strong> A simple flag indicating whether you've completed the initial setup.</li>
+      </ul>
+
+      <h3>Data We Do NOT Collect</h3>
+      <ul>
+        <li>We do <strong>not</strong> collect, store, or transmit any personal information to our servers</li>
+        <li>We do <strong>not</strong> have any backend servers or databases</li>
+        <li>We do <strong>not</strong> track your browsing activity</li>
+        <li>We do <strong>not</strong> collect analytics or usage data</li>
+        <li>We do <strong>not</strong> store any LinkedIn profile data permanently</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h2>How We Use Data</h2>
+      
+      <h3>LinkedIn Profile Data</h3>
+      <p>When you visit a LinkedIn profile and use Popzy:</p>
+      <ul>
+        <li>The extension temporarily reads publicly visible profile information (name, headline, about section, experience) from the current page</li>
+        <li>This data is sent directly to OpenAI's API to generate a personalized message</li>
+        <li>This data is <strong>not</strong> stored permanently and is discarded after the message is generated</li>
+      </ul>
+
+      <h3>OpenAI API Integration</h3>
+      <ul>
+        <li>Your messages are generated using OpenAI's API (specifically the gpt-4o-mini model)</li>
+        <li>Data sent to OpenAI is subject to <a href="https://openai.com/privacy/" target="_blank" rel="noopener">OpenAI's Privacy Policy</a></li>
+        <li>We recommend reviewing OpenAI's data usage policies</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h2>Data Security</h2>
+      <ul>
+        <li>Your API key is stored locally using Chrome's secure storage API</li>
+        <li>All communication with OpenAI's API is encrypted via HTTPS</li>
+        <li>No data is transmitted to any servers owned or operated by Popzy</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h2>Third-Party Services</h2>
+      <p>Popzy integrates with the following third-party services:</p>
+      <ul>
+        <li><strong>OpenAI API:</strong> Used to generate AI-powered messages. See <a href="https://openai.com/privacy/" target="_blank" rel="noopener">OpenAI's Privacy Policy</a></li>
+        <li><strong>LinkedIn:</strong> The extension reads publicly visible profile data from LinkedIn pages you visit. See <a href="https://www.linkedin.com/legal/privacy-policy" target="_blank" rel="noopener">LinkedIn's Privacy Policy</a></li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h2>Your Rights</h2>
+      <p>You have full control over your data:</p>
+      <ul>
+        <li><strong>Delete your API key</strong> at any time through the extension settings</li>
+        <li><strong>Uninstall the extension</strong> to remove all locally stored data</li>
+        <li><strong>Clear browser data</strong> to remove all extension storage</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h2>Permissions Explained</h2>
+      <p>Popzy requires the following browser permissions:</p>
+      <ul>
+        <li><strong>storage:</strong> To save your API key and settings locally</li>
+        <li><strong>tabs:</strong> To detect when you're on a LinkedIn profile page</li>
+        <li><strong>activeTab:</strong> To read profile information from the current LinkedIn page</li>
+        <li><strong>Host permissions for linkedin.com:</strong> To access LinkedIn profile pages</li>
+        <li><strong>Host permissions for api.openai.com:</strong> To make API requests to OpenAI</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h2>Children's Privacy</h2>
+      <p>Popzy is not intended for use by children under 13 years of age. We do not knowingly collect personal information from children under 13.</p>
+    </div>
+
+    <div class="card">
+      <h2>Changes to This Policy</h2>
+      <p>We may update this privacy policy from time to time. We will notify users of any material changes by updating the "Last Updated" date at the top of this page.</p>
+    </div>
+
+    <div class="card">
+      <h2>Contact</h2>
+      <p>If you have questions or concerns about this privacy policy, please contact us at:</p>
+      <p><strong>Email:</strong> <a href="mailto:nikhilsachdeva57@gmail.com">nikhilsachdeva57@gmail.com</a></p>
+    </div>
+
+    <footer>
+      <p>&copy; 2026 Popzy. All rights reserved.</p>
+    </footer>
+  </div>
+</body>
+</html>
